@@ -16,6 +16,8 @@ les horaires, le type d’accompagnement au numérique proposé  (ateliers colle
 * **Rapport du CNN sur l'inclusion numérique**
 https://cnnumerique.fr/inclusion/
 
+* **Baromètre du numérique**
+https://www.data.gouv.fr/fr/datasets/barometre-du-numerique-2007-2016/
 
 
 
