@@ -1,4 +1,4 @@
-# Bienvenue dans le wiki de l'École des Données !
+## Bienvenue dans le wiki de l'École des Données !
 
 Ce wiki sert à identifier et documenter les jeux de données qui seront potentiellement utilisées lors d'expéditions de données.
 
