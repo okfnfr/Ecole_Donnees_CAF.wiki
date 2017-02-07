@@ -13,11 +13,18 @@ les horaires, le type d’accompagnement au numérique proposé  (ateliers colle
 
 ### Données
 
-* **Rapport du CNN sur l'inclusion numérique**
+* **Rapport du CNN sur l'inclusion numérique**  
+
 https://cnnumerique.fr/inclusion/
 
-* **Baromètre du numérique**
+* **Baromètre du numérique**  
+
 https://www.data.gouv.fr/fr/datasets/barometre-du-numerique-2007-2016/
+
+* **Liste des EPN (en CSV)**  
+
+http://www.netpublic.fr/net-public/espaces-publics-numeriques/repertoire-national/#cmq_path=liste&cmq_territory=FRANCE%20METROPOLITAINE
+
 
 
 
