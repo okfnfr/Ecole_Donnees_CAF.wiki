@@ -1,0 +1,21 @@
+
+### Problématique:
+
+L’inclusion numérique est déterminante dans l’accès aux droits et les taux de non-recours aux aides sociales. Différentes étapes sont donc nécessaires pour permettre l’inclusion numérique de l’ensemble des habitants. La première serait de recenser et de donner de la visibilité à l’offre existante :
+
+Quelle est l’offre existante sur le territoire notamment en matière d’espaces numériques et d’accompagnement au numérique et par conséquent à l’accès aux droits ?
+
+* Repérer l’offre existante sur un territoire
+Les lieux, les espaces proposant une offre numérique (points numériques) intégrant notamment un accompagnement aux démarches numériques (type d’accompagnement) 
+
+* Caractériser chaque offre en enrichissant les données existantes : 
+les horaires, le type d’accompagnement au numérique proposé  (ateliers collectifs / accueil individuel / apprendre à faire).      
+
+### Données
+
+* **Rapport du CNN sur l'inclusion numérique**
+https://cnnumerique.fr/inclusion/
+
+
+
+
