@@ -1,19 +1,24 @@
 ### [Accueil](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki)
 ***
 
-## Ressources par couverture géographique
-### [Paris et Grand Paris](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Paris)
+### Ressources par couverture géographique
+#### [Paris et Grand Paris](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Paris)
+* Open Data Paris
+* Open Data de l'Atelier d'Urbanisme (Grand Paris)
+* 
 
 
 ***
-## Ressources par thématiques
+### Ressources par thématiques
 
-### [Accès aux droits et inclusion numérique](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Acc%C3%A8s-aux-droits-et-inclusion-num%C3%A9rique)
+#### [Accès aux droits et inclusion numérique](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Acc%C3%A8s-aux-droits-et-inclusion-num%C3%A9rique)
 
 * Rapport du CNN
 * Baromètre du numérique
 * Liste des EPN
 
-### Parentalité 
+#### Parentalité 
 
-### Relations parents-école
+### Ressources CAF 
+
+#### Relations parents-école
