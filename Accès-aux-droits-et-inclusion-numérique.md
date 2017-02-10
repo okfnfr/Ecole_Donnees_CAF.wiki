@@ -25,6 +25,8 @@ https://www.data.gouv.fr/fr/datasets/barometre-du-numerique-2007-2016/
 
 http://www.netpublic.fr/net-public/espaces-publics-numeriques/repertoire-national/#cmq_path=liste&cmq_territory=FRANCE%20METROPOLITAINE
 
-
+### Autres
+Consultation Agence du Numérique : 1. Comment mettre en place un diagnostic numérique du territoire ?
+https://article69.agencedunumerique.gouv.fr/topic/588b569dc51fa31d5291fd5a
 
 
