@@ -2,7 +2,7 @@
 ***
 
 ### Ressources par couverture géographique
-#### [Paris et Grand Paris](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Paris)
+#### [Paris et Grand Paris](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Paris et Grand Paris)
 * Open Data Paris
 * Open Data de l'Atelier d'Urbanisme (Grand Paris)
 * data.gouv.fr (couverture spatiale Paris)
