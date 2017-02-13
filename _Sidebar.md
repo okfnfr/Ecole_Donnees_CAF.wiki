@@ -11,6 +11,8 @@
 ***
 ### Ressources par thématiques
 
+#### [Ressources Caf](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Ressources-Caf)
+
 #### [Accès aux droits et inclusion numérique](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Acc%C3%A8s-aux-droits-et-inclusion-num%C3%A9rique)
 
 * Rapport du CNN
@@ -20,5 +22,3 @@
 #### Parentalité 
 
 #### Relations parents-école
-
-#### [Ressources CAF](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Ressources-Caf)
