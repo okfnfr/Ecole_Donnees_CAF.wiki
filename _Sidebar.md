@@ -19,6 +19,10 @@
 * Rapport du CNN
 * Baromètre du numérique
 * Liste des EPN
+* Audiences quotidiennes des principaux sites web gouvernementaux
+* Tableau de bord des services publics numériques
+* Les TIC auprès des ménages (INSEE) 
+
 
 #### Parentalité 
 
