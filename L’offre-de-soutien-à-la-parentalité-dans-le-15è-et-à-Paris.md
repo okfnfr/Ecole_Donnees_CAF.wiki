@@ -23,9 +23,9 @@ https://www.insee.fr/fr/metadonnees/definition/c1465
 [Sur DataFrance](http://map.datafrance.info/population?coords.lat=48.8589&coords.lng=2.3469&d.d1.id=familles&d.d1.gr=iris&d.d1.y=2010&d.d1.gp=part-des-familles&d.d1.on=1&d.d1.slug=d1&zoom=12)
 Le taux de familles du 15è est de 42,6%, tous les arrondissements se situent entre 38è (11è) et 49% (19è et 16è) 
 
-* **Taux de familles monoparentales**
+* **Taux de familles monoparentales**     
 Voir les chiffres de recensement de [l'INSEE](https://www.insee.fr/fr/statistiques/1281271#sources)
 
-* ** Nombre de familles bénéficiant du Bon Vacances**   
+* **Nombre de familles bénéficiant du Bon Vacances**   
 Voir données Caf
 
