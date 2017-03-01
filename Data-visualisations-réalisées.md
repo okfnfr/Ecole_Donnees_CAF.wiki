@@ -1,5 +1,5 @@
 
-#### Part de ménages allocataires dans le 13è arrondissement
+### Part des ménages allocataires dans le 13è arrondissement
 
 En 2013 dans le 13e arrondissement, environ **41 % des ménages sont allocataires**      
  
