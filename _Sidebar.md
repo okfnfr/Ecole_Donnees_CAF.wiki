@@ -16,6 +16,8 @@
 
 #### [Accès aux droits et inclusion numérique](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Acc%C3%A8s-aux-droits-et-inclusion-num%C3%A9rique)
 
+
+* [Data Visualisations](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/Data-visualisations-r%C3%A9alis%C3%A9es)
 * Rapport du CNN
 * Baromètre du numérique
 * Liste des EPN
