@@ -13,6 +13,8 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 330 158 connexions
 6 connexions dans l'année par foyer allocataire
 
+
+
 * Application :  
 217 956 connexions à l'application mobile      
 9 connexions dans l'année par foyer allocataire
