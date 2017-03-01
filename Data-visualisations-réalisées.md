@@ -1,0 +1,19 @@
+
+#### Part de ménages allocataires dans le 13è arrondissement
+
+En 2013 dans le 13e arrondissement, environ **41 % des ménages sont allocataires**      
+ 
+* **36 607** foyers allocataires (_toutes prestations confondues_)   
+source : [Répartition des foyers allocataires selon le type de famille - par Commune](http://data.caf.fr/dataset/repartition-des-foyers-allocataires-selon-le-type-de-famille-par-commune)      
+* pour **89 566** ménages au total (source : [Comparateur de territoire 13è arrondissement](https://www.insee.fr/fr/statistiques/1405599?geo=DEP-75+COM-75113)   
+
+### Utilisation du portail Caf.fr et application mobile en 2015 dans le 13e arrondissement :   
+
+* Site web caf.fr :   
+330 158 connexions
+6 connexions dans l'année par foyer allocataire
+
+* Application :  
+217 956 connexions à l'application mobile      
+9 connexions dans l'année par foyer allocataire
+
