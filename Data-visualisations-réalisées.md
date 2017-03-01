@@ -12,8 +12,7 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 * Site web caf.fr :   
 330 158 connexions
 6 connexions dans l'année par foyer allocataire
-
-
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/VIZ_CAF_connexions_siteweb.png)
 
 * Application :  
 217 956 connexions à l'application mobile      
