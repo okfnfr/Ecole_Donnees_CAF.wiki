@@ -18,3 +18,7 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 217 956 connexions à l'application mobile      
 9 connexions dans l'année par foyer allocataire
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/VIZ_CAF_connexions_appli.png)
+
+## Carte des EPN
+
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/carte_des_epn_13e.png)
