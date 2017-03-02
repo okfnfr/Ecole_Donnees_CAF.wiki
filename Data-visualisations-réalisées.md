@@ -23,6 +23,10 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/contacts.png)
 
+* Carte à l'IRIS des modes de contact dans le 13e : 
+
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/carte_contacts.png)
+
 ## Carte des EPN
 
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/epn.png)
