@@ -19,6 +19,10 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 9 connexions dans l'année par foyer allocataire
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/VIZ_CAF_connexions_appli.png)
 
+* Comparaison des modes de contact dématérialisés avec ceux, physiques, en agence : 
+
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/contacts.png)
+
 ## Carte des EPN
 
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/carte_des_epn_13e.png)
