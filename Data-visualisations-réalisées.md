@@ -30,3 +30,7 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 ## Carte des EPN
 
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/epn.png)
+
+## Carte des points d'accès wifi de la Ville de Paris
+
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/wifi.png)
