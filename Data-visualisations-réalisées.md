@@ -25,4 +25,4 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 
 ## Carte des EPN
 
-![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/carte_des_epn_13e.png)
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/epn.png)
