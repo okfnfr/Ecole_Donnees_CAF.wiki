@@ -37,4 +37,4 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 
 ## LEs 13è en chiffres
 
-![](https://github.com/okfnfr/Ecole_Donnees_CAF/blob/master/livrables/LE13eENCHIFFRES-infographie_part1.png)
+![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/LE13eENCHIFFRES-infographie_OK.png)
