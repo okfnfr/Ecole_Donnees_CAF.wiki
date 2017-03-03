@@ -34,3 +34,7 @@ source : [Répartition des foyers allocataires selon le type de famille - par Co
 ## Carte des points d'accès wifi de la Ville de Paris
 
 ![](https://raw.githubusercontent.com/okfnfr/Ecole_Donnees_CAF/master/livrables/wifi.png)
+
+## LEs 13è en chiffres
+
+![](https://github.com/okfnfr/Ecole_Donnees_CAF/blob/master/livrables/LE13eENCHIFFRES-infographie_part1.png)
