@@ -28,6 +28,7 @@
 
 #### [Parentalité](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/L%E2%80%99offre-de-soutien-%C3%A0-la-parentalit%C3%A9-dans-le-15%C3%A8-et-%C3%A0-Paris) 
 
+* [Déroulé détaillé de l'expédition](https://github.com/okfnfr/Ecole_Donnees_CAF/wiki/D%C3%A9roul%C3%A9-de-l'exp%C3%A9dition-de-donn%C3%A9es-sur-la-parentalit%C3%A9)
 * Part des familles par arrondissement + IRIS
 * Taux de familles monoparentales 
 * Nombre de familles bénéficiant du Bon Vacances
