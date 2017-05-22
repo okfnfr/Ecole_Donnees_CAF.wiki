@@ -9,3 +9,5 @@ Voici le guide pour ajouter une ressource ou un jeu de données :
 3. Cliquer sur "Edit" et ajouter votre ressource à la liste.
 
 Sauvegarder la page en cliquant sur Save Page.
+
+Blog Post en anglais sur la [méthodologie](https://ecoledesdonnees.github.io/site/fondamentaux/2017/04/22/running-data-expeditions-in-a-context-of-low-tech-literacy/) appliquée pour les 3 expéditions
